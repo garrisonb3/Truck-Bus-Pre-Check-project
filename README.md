@@ -1,3 +1,3 @@
-#headers
-\bullet points
+# headers
+- bullet points
 regular text
